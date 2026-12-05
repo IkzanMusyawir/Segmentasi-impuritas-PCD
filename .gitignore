@@ -1,0 +1,21 @@
+/*
+!/.gitignore
+!/README.md
+!/requirements.txt
+!/code/
+!/data/
+
+/code/*
+!/code/EKSPERIMEN FINAL.ipynb
+
+/data/*
+!/data/raw/
+!/data/annotations_latest/
+
+/data/raw/*
+!/data/raw/*.jpg
+!/data/raw/*.jpeg
+!/data/raw/*.png
+
+/data/annotations_latest/*
+!/data/annotations_latest/*.json
